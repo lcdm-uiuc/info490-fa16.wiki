@@ -1,4 +1,4 @@
-# Welcome to the info490-sp16 FAQ page!
+# Welcome to the INFO490-FA16 FAQ page!
 
 Hi Everyone,
 
@@ -10,11 +10,11 @@ If you would like to suggest a question, or post a page for the FAQ wiki, the pr
 
 1) Post your question and answer on a **NEW PAGE** on the Wiki, making sure that the title is descriptive so that other students may find your question and answer easily. Note that questions can (and in some cases will) be Operating System dependent (i.e., Mac or Windows).
 
-2) When you have finished, email Samantha (thrush2@illinois.edu) with the header of your new Wiki page.
+2) When you have finished, email Tyler (tkim139@illinois.edu) with the header of your new Wiki page.
 
-3) Samantha (and possibly Dr. Brunner) will review your FAQ page if it is accurate, complete, and unique enough to receive 5 bonus points.  If the post is inappropriate, or if the topic has already been covered before, we reserve the right to delete your Wiki page and no bonus points will be awarded.  If the post is inappropriate, you might also be subject to a point deduction.
+3) Tyler (and possibly Dr. Brunner) will review your FAQ page if it is accurate, complete, and unique enough to receive 5 bonus points.  If the post is inappropriate, or if the topic has already been covered before, we reserve the right to delete your Wiki page and no bonus points will be awarded.  If the post is inappropriate, you might also be subject to a point deduction.
 
-If you have any questions about this, please ask either Dr. Brunner or Samantha.
+If you have any questions about this, please ask either Dr. Brunner or Tyler.
 
 
 # Please note!
@@ -28,4 +28,4 @@ If you find yourself asking questions like these:
 
 **One of the code cells in `XXXXX.ipynb` does not work/does not produce the same output. I know how to fix it. You can fix it by doing XXXXX.**
 
-Please consider sending a pull request rather than contacting the instructional staff. If you don't know how to submit a pull request, we've written [a guide on how to do a pull request](https://github.com/UI-DataScience/info490-sp16/blob/master/CONTRIBUTING.md).
+Please consider sending a pull request rather than contacting the instructional staff. If you don't know how to submit a pull request, we've written [a guide on how to do a pull request](https://github.com/UI-DataScience/info490-fa16/blob/master/CONTRIBUTING.md).
