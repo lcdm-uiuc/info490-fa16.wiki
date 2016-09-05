@@ -14,7 +14,7 @@ your browser, or select `Running` -> `>_ terminals/1` on the main page.
 
 ## Q: I get a `503: Proxy Target Missing` error when I click on `My Server` on JupyterHub.
 
-A: If you have registered late for the course, email the server administrator (Edward).
+A: Email the server administrator (Edward, NetID: jkim575) and he will restart your server.
 If you were able to log in before and see this error, you probably didn't close your
 browser after a session and let the server sit idle for a while. After each session,
 it's a good idea to stop your server from `Control Panel` and/or close your browser.
@@ -25,6 +25,20 @@ close your browser completely and restart your browser (or use the incognito mod
 broswers). If the problem persists, email the server admin. Please state
 clearly in the email if you let your session expire, what the error message
 was, etc.
+
+## Q: I get a `500: Internal Server Error`.
+
+A: If you see when you log onto the server, e.g.
+
+```
+500 : Internal Server Error
+Spawner failed to start [status=ExitCode=1, Error='', FinishedAt=2016-09-05T17:31:42.287798982Z]
+```
+
+email the server administrator (Edward, NetID: jkim575) and he will restart your server.
+If you were able to log in before and see this error, you probably didn't close your
+browser after a session and let the server sit idle for a while. After each session,
+it's a good idea to stop your server from `Control Panel` and/or close your browser.
 
 # Video
 
